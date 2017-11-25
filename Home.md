@@ -20,17 +20,17 @@ Response Body:
 
 `{`
 
-    `"id": 1,`
+    "id": 1,
 
-    `"numeroPedido": "1234",`
+    "numeroPedido": "1234",
 
-    `"idCliente": 1,`
+    "idCliente": 1,
 
-    `"nomeRecebedor": "Hulk",`
+    "nomeRecebedor": "Hulk",
 
-    `"cpfRecebedor": "123456789",`
+    "cpfRecebedor": "123456789",
 
-    `"dataHoraEntrega": "1970-01-01 02:00:00"`
+    "dataHoraEntrega": "1970-01-01 02:00:00"
 
 `}`
 
