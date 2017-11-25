@@ -34,7 +34,7 @@ Response Body:
 
     }
 
-Possible responses: 200, 500
+Possible responses: 200, 500, 404
 
 2. Create Order with order number and customer id obligatorily.
 
@@ -62,4 +62,4 @@ Request Body:
 
     }
 
-Possible responses: 200, 500
+Possible responses: 200, 500, 400
