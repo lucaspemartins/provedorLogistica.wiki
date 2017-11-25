@@ -18,21 +18,21 @@ Request Body: None
 
 Response Body:
 
-`{`
+    {
 
-    "id": 1,
+        "id": 1,
 
-    "numeroPedido": "1234",
+        "numeroPedido": "1234",
 
-    "idCliente": 1,
+        "idCliente": 1,
 
-    "nomeRecebedor": "Hulk",
+        "nomeRecebedor": "Hulk",
 
-    "cpfRecebedor": "123456789",
+        "cpfRecebedor": "123456789",
 
-    "dataHoraEntrega": "1970-01-01 02:00:00"
+        "dataHoraEntrega": "1970-01-01 02:00:00"
 
-`}`
+    }
 
 Possible responses: 200, 500
 
@@ -46,20 +46,20 @@ Request Headers: None
 
 Request Body: 
 
-`{`
+    {
 
-	`"id": "2",`
+        "id": "2",
 
-	`"numeroPedido": "1235",`
+        "numeroPedido": "1235",
 
-	`"idCliente": "2",`
+        "idCliente": "2",
 
-	`"nomeRecebedor": "Thor",`
+        "nomeRecebedor": "Thor",
 
-	`"cpfRecebedor": null,`
+        "cpfRecebedor": null,
 
-	`"dataHoraEntrega": null`
+        "dataHoraEntrega": null
 
-`}`
+    }
 
 Possible responses: 200, 500
