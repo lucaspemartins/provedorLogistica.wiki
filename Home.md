@@ -48,8 +48,6 @@ Request Body:
 
     {
 
-        "id": "2",
-
         "numeroPedido": "1235",
 
         "idCliente": "2",
