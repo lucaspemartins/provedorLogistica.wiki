@@ -65,3 +65,40 @@ Request Body:
     }
 
 Possible responses: 200, 500, 400, 401
+
+-- -----------------------------------------------------
+### Database Creation
+
+-- Schema logistica
+```
+CREATE SCHEMA IF NOT EXISTS `logistica` DEFAULT CHARACTER SET utf8 ;
+USE `logistica` ;
+```
+
+-- Table `logistica`.`entregas`
+```
+CREATE TABLE IF NOT EXISTS `logistica`.`entregas` (
+  `id` INT(11) NOT NULL AUTO_INCREMENT,
+  `numero_pedido` VARCHAR(45) NOT NULL,
+  `id_cliente` VARCHAR(45) NOT NULL,
+  `nome_recebedor` VARCHAR(45) NULL DEFAULT NULL,
+  `cpf_recebedor` VARCHAR(45) NULL DEFAULT NULL,
+  `data_hora_entrega` VARCHAR(45) NULL DEFAULT NULL,
+  PRIMARY KEY (`id`))
+ENGINE = InnoDB
+AUTO_INCREMENT = 7
+DEFAULT CHARACTER SET = utf8;
+```
+
+-- Table `logistica`.`users`
+```
+CREATE TABLE IF NOT EXISTS `logistica`.`users` (
+  `id` INT(11) NOT NULL AUTO_INCREMENT,
+  `username` VARCHAR(45) NOT NULL,
+  `password` VARCHAR(45) NOT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE INDEX `username_UNIQUE` (`username` ASC))
+ENGINE = InnoDB
+AUTO_INCREMENT = 2
+DEFAULT CHARACTER SET = utf8;
+```
